@@ -1,5 +1,7 @@
 # TrustOTA — Secure OTA Update Project
 
+[![Firmware build](https://github.com/ameniarouri-ops/TrustOTA/actions/workflows/ci.yml/badge.svg)](https://github.com/ameniarouri-ops/TrustOTA/actions/workflows/ci.yml)
+
 TrustOTA is an embedded-systems project focused on authenticated firmware updates for ESP8266/ESP32-class devices. The intended design uses signed firmware releases and a backend that verifies update metadata before a device accepts an update.
 
 ## Current public repository contents
@@ -23,7 +25,7 @@ Install PlatformIO, then from `firmware/trustota-firmware/` run:
 pio run
 ```
 
-Before uploading, copy `src/secrets.example.h` to `src/secrets.h` and replace the placeholders with local Wi-Fi credentials. Do not commit real credentials.
+Before uploading, copy `firmware/trustota-firmware/src/secrets.example.h` to `firmware/trustota-firmware/src/secrets.h` and replace the placeholders with local Wi-Fi credentials. Do not commit real credentials.
 
 ## Work needed before presenting this as a complete secure OTA system
 
